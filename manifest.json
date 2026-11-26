@@ -1,0 +1,12 @@
+{
+  "name": "Awesome English",
+  "short_name": "Awesome English",
+  "description": "A quiet collection of everyday English phrases and learning resources.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f2e9",
+  "theme_color": "#b45f3c",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
