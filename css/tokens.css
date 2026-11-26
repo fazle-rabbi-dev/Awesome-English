@@ -42,9 +42,9 @@
 }
 
 .dark {
-  --bg: #141310;
-  --bg-deep: #0e0d0b;
-  --surface: #1d1b16;
+  --bg: #191919;
+  --bg-deep: #141414;
+  --surface: #252525;
   --surface-2: #23201a;
   --surface-3: #2b2720;
   --ink: #eee7da;

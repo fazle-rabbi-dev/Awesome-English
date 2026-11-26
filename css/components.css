@@ -605,6 +605,16 @@
   }
 }
 
+.resource-bar {
+  margin-top: var(--topbar-h);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px clamp(14px, 2.4vw, 30px);
+  max-width: 1560px;
+  margin: 0 auto;
+}
+.resource-bar .text-btn { padding: 6px 10px; }
 @media (max-width: 640px) {
   .chapter-count {
     display: none;
