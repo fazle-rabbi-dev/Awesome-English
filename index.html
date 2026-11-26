@@ -57,10 +57,24 @@
         <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </div>
 
-      <button id="themeBtn" class="icon-btn theme-btn" type="button" aria-label="Switch theme">
-        <span class="icon theme-icon-sun" data-icon="sun" aria-hidden="true"></span>
-        <span class="icon theme-icon-moon" data-icon="moon" aria-hidden="true"></span>
-      </button>
+      <div class="topbar-actions">
+        <div class="lang-dropdown">
+          <button id="langBtn" class="lang-btn" type="button"
+                  aria-label="Meaning language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+            <span id="langBtnLabel">Bangla</span>
+            <span class="lang-caret" aria-hidden="true"></span>
+          </button>
+          <div id="langMenu" class="dropdown-menu" role="menu" hidden>
+            <a class="dropdown-item" role="menuitem" data-lang="bn" href="#">Bangla</a>
+            <a class="dropdown-item" role="menuitem" data-lang="ur" href="#">Urdu</a>
+          </div>
+        </div>
+
+        <button id="themeBtn" class="icon-btn theme-btn" type="button" aria-label="Switch theme">
+          <span class="icon theme-icon-sun" data-icon="sun" aria-hidden="true"></span>
+          <span class="icon theme-icon-moon" data-icon="moon" aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -178,6 +192,24 @@
   <script src="js/ui.js"></script>
   <script src="js/theme.js"></script>
   <script src="js/app.js"></script>
+  <script>
+    (function(){
+      var btn=document.getElementById('langBtn');
+      var menu=document.getElementById('langMenu');
+      if(!btn||!menu) return;
+      var saved=localStorage.getItem('ae-lang')||'bn';
+      var names={bn:'Bangla',ur:'Urdu'};
+      var label=document.getElementById('langBtnLabel');
+      if(label) label.textContent=names[saved]||'Bangla';
+      menu.querySelectorAll('[data-lang]').forEach(function(a){
+        if(a.getAttribute('data-lang')===saved){a.classList.add('is-active');a.setAttribute('aria-current','true');}
+        a.addEventListener('click',function(e){e.preventDefault();localStorage.setItem('ae-lang',a.getAttribute('data-lang'));location.reload();});
+      });
+      btn.addEventListener('click',function(e){e.stopPropagation();menu.hidden=!menu.hidden;btn.setAttribute('aria-expanded',String(!menu.hidden));});
+      document.addEventListener('click',function(e){if(!btn.contains(e.target)&&!menu.contains(e.target)){menu.hidden=true;btn.setAttribute('aria-expanded','false');}});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){menu.hidden=true;btn.setAttribute('aria-expanded','false');btn.focus();}});
+    })();
+  </script>
   <script>
     (function(){var b=document.getElementById('resourceFabBtn');var m=document.getElementById('resourceFabMenu');if(b&&m){b.addEventListener('click',function(){m.hidden=!m.hidden;});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!m.contains(e.target)){m.hidden=true;}});}})();
   </script>

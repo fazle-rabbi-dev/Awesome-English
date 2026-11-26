@@ -68,24 +68,38 @@
   function createCard(phrase) {
     var card = document.createElement("article");
     card.className = "phrase";
+    var lang = (function(){ try { return localStorage.getItem('ae-lang') || 'bn'; } catch(e){ return 'bn'; } })();
+    var extra = '';
+    if (lang === 'bn') extra = '<p class="phrase-bangla" lang="bn">' + App.escapeHTML(phrase.bangla) + '</p>';
+    else if (lang === 'ur') extra = '<p class="phrase-urdu" lang="ur" dir="rtl">' + App.escapeHTML(phrase.urdu || phrase.english) + '</p>';
     card.innerHTML =
-      '<p class="phrase-bangla" lang="bn">' + App.escapeHTML(phrase.bangla) + "</p>" +
       '<p class="phrase-english" lang="en">' + App.escapeHTML(phrase.english) + "</p>" +
+      extra +
       '<button class="copy-btn" type="button" aria-label="Copy: ' +
       App.escapeHTML(phrase.english) + '">' + App.icon("copy") + "</button>";
 
     card._english = phrase.english;
     card._bangla = phrase.bangla;
-    card._haystack = (phrase.english + " " + phrase.bangla + " " + phrase.phonetic).toLowerCase();
+    card._urdu = phrase.urdu || "";
+    card._haystack = (phrase.english + " " + phrase.bangla + " " + (phrase.urdu||"") + " " + phrase.phonetic).toLowerCase();
     card._englishEl = card.querySelector(".phrase-english");
     card._banglaEl = card.querySelector(".phrase-bangla");
+    card._urduEl = card.querySelector(".phrase-urdu");
     return card;
   }
 
   function renderChapters() {
     var fragment = document.createDocumentFragment();
+    var lang = (function(){ try { return localStorage.getItem('ae-lang') || 'bn'; } catch(e){ return 'bn'; } })();
 
-    data.forEach(function (category) {
+    var list = data;
+    if (lang === 'ur') {
+      list = data.filter(function (category) {
+        return category.phrases.some(function (p) { return !!p.urdu; });
+      });
+    }
+
+    list.forEach(function (category) {
       var section = document.createElement("section");
       section.className = "chapter reveal";
       section.id = category.id;
@@ -109,7 +123,9 @@
       grid.className = "phrase-grid";
 
       var cards = [];
-      category.phrases.forEach(function (phrase) {
+      var phrases = category.phrases;
+      if (lang === 'ur') phrases = phrases.filter(function (p) { return !!p.urdu; });
+      phrases.forEach(function (phrase) {
         var card = createCard(phrase);
         cards.push(card);
         grid.appendChild(card);
@@ -153,8 +169,9 @@
 
         if (matches) {
           visible += 1;
-          card._englishEl.innerHTML = App.highlight(card._english, terms);
-          card._banglaEl.innerHTML = App.highlight(card._bangla, terms);
+          if (card._englishEl) card._englishEl.innerHTML = App.highlight(card._english, terms);
+          if (card._banglaEl) card._banglaEl.innerHTML = App.highlight(card._bangla, terms);
+          if (card._urduEl) card._urduEl.innerHTML = App.highlight(card._urdu, terms);
         }
       });
 

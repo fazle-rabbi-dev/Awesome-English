@@ -3,22 +3,122 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
   <title>Spoken English guide — Awesome English</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("eb-theme");
+        var dark = saved ? saved === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-  <header class="topbar"><div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark"><span class="icon" data-icon="leaf"></span></span><span class="brand-text"><strong>Awesome English</strong><small>resources</small></span></a>
-    <nav style="margin-left:auto;display:flex;gap:8px">
-      <a class="text-btn" href="index.html">Everyday phrases</a>
-      <a class="text-btn" href="structures.html">Sentence patterns</a>
-      <a class="text-btn" href="guide.html">Spoken English guide</a>
-    </nav>
-  </div></header>
-  <main class="main"><h1>Spoken English guide</h1><p>47 classes — coming soon in shared style.</p></main>
+  <a class="skip-link" href="#main">Skip to phrases</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Open chapters" aria-controls="sidebar" aria-expanded="false">
+        <span class="icon" data-icon="menu" aria-hidden="true"></span>
+      </button>
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span class="icon" data-icon="leaf"></span></span>
+        <span class="brand-text"><strong>Awesome English</strong><small>a pocket phrasebook</small></span>
+      </a>
+      <div class="search" role="search">
+        <span class="search-icon icon" data-icon="search" aria-hidden="true"></span>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search guide…" aria-label="Search" autocomplete="off" spellcheck="false" />
+      </div>
+      <button id="themeBtn" class="icon-btn theme-btn" type="button" aria-label="Switch theme">
+        <span class="icon theme-icon-sun" data-icon="sun" aria-hidden="true"></span>
+        <span class="icon theme-icon-moon" data-icon="moon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <div class="shell" id="top">
+    <aside id="sidebar" class="sidebar" aria-label="Chapters">
+      <div class="sidebar-head"><span>Chapters</span><span class="pill" id="chapterCount">47</span></div>
+      <nav class="chapter-nav" id="chapterNav"></nav>
+    </aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+    <main class="main" id="main">
+      <section class="hero" id="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Spoken English guide</p>
+        <h1>Spoken English<br /><em>made easy.</em></h1>
+        <p class="hero-copy">47 classes of phrases, vocabulary, and expressions with Bengali meanings.</p>
+      </section>
+      <div id="guideContainer" class="chapters"></div>
+    </main>
+  </div>
+  <div id="resourceFab" style="position:fixed;right:20px;bottom:80px;z-index:999">
+    <div id="resourceFabMenu" hidden style="position:absolute;bottom:52px;right:0;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px;min-width:180px;box-shadow:var(--shadow-md)">
+      <a class="nav-item" href="index.html">Everyday phrases</a>
+      <a class="nav-item" href="structures.html">Sentence patterns</a>
+      <a class="nav-item" href="guide.html">Spoken English guide</a>
+    </div>
+    <button id="resourceFabBtn" type="button" aria-label="Resources" style="width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-md);display:grid;place-items:center;font-size:20px;cursor:pointer">
+      📚
+    </button>
+  </div>
+  <script src="js/icons.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data-guide.js"></script>
+  <script src="js/render-guide.js"></script>
+  <script>
+    (function(){ if(window.App&&App.icon){ Array.prototype.forEach.call(document.querySelectorAll("[data-icon]"), function(el){ el.innerHTML = App.icon(el.getAttribute("data-icon")); }); } })();
+  </script>
+  <script>
+    (function(){var b=document.getElementById('resourceFabBtn');var m=document.getElementById('resourceFabMenu');if(b&&m){b.addEventListener('click',function(){m.hidden=!m.hidden;});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!m.contains(e.target)){m.hidden=true;}});}})();
+  </script>
+  <script>
+    (function(){
+      var btn=document.getElementById('menuBtn');
+      var sidebar=document.getElementById('sidebar');
+      var bd=document.getElementById('backdrop');
+      function close(){document.body.classList.remove('nav-open');}
+      if(btn){btn.addEventListener('click',function(e){e.stopPropagation();document.body.classList.toggle('nav-open');});}
+      if(bd){bd.addEventListener('click',close);}
+      if(sidebar){sidebar.addEventListener('click',function(e){if(e.target.closest('.nav-item')) close();});}
+      document.addEventListener('click',function(e){if(document.body.classList.contains('nav-open') && !sidebar.contains(e.target) && !btn.contains(e.target)){close();}});
+    })();
+  </script>
+  <script>
+    (function(){
+      var input=document.getElementById('searchInput');
+      if(!input) return;
+      input.addEventListener('input', function(){
+        var q=input.value.trim().toLowerCase();
+        document.querySelectorAll('#guideContainer .chapter').forEach(function(sec){
+          var text=sec.textContent.toLowerCase();
+          sec.style.display = (!q || text.indexOf(q)!==-1) ? '' : 'none';
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function(){
+      var nav=document.getElementById('chapterNav');
+      var secs=document.querySelectorAll('#guideContainer .chapter');
+      if(!nav||!secs.length) return;
+      var items=nav.querySelectorAll('.nav-item');
+      function spy(){
+        var y=window.scrollY+120;
+        var active=-1;
+        secs.forEach(function(s,i){ if(s.offsetTop<=y) active=i; });
+        items.forEach(function(it,i){ it.classList.toggle('is-active', i===active); });
+      }
+      window.addEventListener('scroll',spy,{passive:true});
+      spy();
+    })();
+  </script>
 </body>
 </html>

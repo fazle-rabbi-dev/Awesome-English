@@ -10,127 +10,152 @@ window.PHRASE_DATA = [
       {
         "phonetic": "Ami mone kori eta bhalo hobe.",
         "bangla": "আমি মনে করি এটা ভালো হবে।",
-        "english": "I think this will be good."
+        "english": "I think this will be good.",
+        "urdu": "میں سمجھتا ہوں یہ اچھا ہوگا۔"
       },
       {
         "phonetic": "Amar mone hoy eta thik ache.",
         "bangla": "আমার মনে হয় এটা ঠিক আছে।",
-        "english": "I think it's fine."
+        "english": "I think it's fine.",
+        "urdu": "میں سمجھتا ہوں یہ ٹھیک ہے۔"
       },
       {
         "phonetic": "Amar mone hoy na eta kaj korbe.",
         "bangla": "আমার মনে হয় না এটা কাজ করবে।",
-        "english": "I don't think it will work."
+        "english": "I don't think it will work.",
+        "urdu": "میں نہیں سمجھتا یہ کام کرے گا۔"
       },
       {
         "phonetic": "Ami eta niye nishchit na.",
         "bangla": "আমি এটা নিয়ে নিশ্চিত না।",
-        "english": "I'm not sure about this."
+        "english": "I'm not sure about this.",
+        "urdu": "میں اس بارے میں مطمئن نہیں۔"
       },
       {
         "phonetic": "Amar mote, amader opekkha kora uchit.",
         "bangla": "আমার মতে, আমাদের অপেক্ষা করা উচিত।",
-        "english": "In my opinion, we should wait."
+        "english": "In my opinion, we should wait.",
+        "urdu": "میری رائے میں، ہمیں انتظار کرنا چاہیے۔"
       },
       {
         "phonetic": "Ami ekmot.",
         "bangla": "আমি একমত।",
-        "english": "I agree."
+        "english": "I agree.",
+        "urdu": "میں متفق ہوں۔"
       },
       {
         "phonetic": "Ami ekmot na.",
         "bangla": "আমি একমত না।",
-        "english": "I don't agree."
+        "english": "I don't agree.",
+        "urdu": "میں متفق نہیں۔"
       },
       {
         "phonetic": "Apni thik bolechen.",
         "bangla": "আপনি ঠিক বলেছেন।",
-        "english": "You're right."
+        "english": "You're right.",
+        "urdu": "آپ بالکل درست ہیں۔"
       },
       {
         "phonetic": "Eta bhalo idea.",
         "bangla": "এটা ভালো আইডিয়া।",
-        "english": "That's a good idea."
+        "english": "That's a good idea.",
+        "urdu": "یہ اچھا آئیڈیا ہے۔"
       },
       {
         "phonetic": "Ami eta pochondo kori.",
         "bangla": "আমি এটা পছন্দ করি।",
-        "english": "I like this."
+        "english": "I like this.",
+        "urdu": "مجھے یہ پسند ہے۔"
       },
       {
         "phonetic": "Ami eta pochondo kori na.",
         "bangla": "আমি এটা পছন্দ করি না।",
-        "english": "I don't like this."
+        "english": "I don't like this.",
+        "urdu": "مجھے یہ پسند نہیں۔"
       },
       {
         "phonetic": "Amar kache eta bhalo mone hoyeche.",
         "bangla": "আমার কাছে এটা ভালো মনে হয়েছে।",
-        "english": "It seemed good to me."
+        "english": "It seemed good to me.",
+        "urdu": "مجھے لگا یہ اچھا ہے۔"
       },
       {
         "phonetic": "Ami vebechilam apni eta chaiben.",
         "bangla": "আমি ভেবেছিলাম আপনি এটা চাইবেন।",
-        "english": "I thought you'd want this."
+        "english": "I thought you'd want this.",
+        "urdu": "میں سمجھا آپ یہ چاہیں گے۔"
       },
       {
         "phonetic": "Ami vebechilam eta shohoj hobe.",
         "bangla": "আমি ভেবেছিলাম এটা সহজ হবে।",
-        "english": "I thought it would be easy."
+        "english": "I thought it would be easy.",
+        "urdu": "میں سمجھا یہ آسان ہوگا۔"
       },
       {
         "phonetic": "Ami vebechilam apni itimoddhe janen.",
         "bangla": "আমি ভেবেছিলাম আপনি ইতিমধ্যে জানেন।",
-        "english": "I thought you already knew."
+        "english": "I thought you already knew.",
+        "urdu": "میں سمجھا آپ پہلے سے جانتے ہیں۔"
       },
       {
         "phonetic": "Amar mone hoy ami eta age dekhechi.",
         "bangla": "আমার মনে হয় আমি এটা আগে দেখেছি।",
-        "english": "I think I've seen this before."
+        "english": "I think I've seen this before.",
+        "urdu": "میں سمجھتا ہوں میں نے یہ پہلے دیکھا ہے۔"
       },
       {
         "phonetic": "Eta amar kache notun.",
         "bangla": "এটা আমার কাছে নতুন।",
-        "english": "This is new to me."
+        "english": "This is new to me.",
+        "urdu": "یہ مجھے نیا لگتا ہے۔"
       },
       {
         "phonetic": "Eta amar kache porishkar.",
         "bangla": "এটা আমার কাছে পরিষ্কার।",
-        "english": "It's clear to me."
+        "english": "It's clear to me.",
+        "urdu": "مجھے یہ واضح ہے۔"
       },
       {
         "phonetic": "Eta amar kache porishkar na.",
         "bangla": "এটা আমার কাছে পরিষ্কার না।",
-        "english": "It's not clear to me."
+        "english": "It's not clear to me.",
+        "urdu": "مجھے یہ واضح نہیں۔"
       },
       {
         "phonetic": "Ami bujhte parchhi.",
         "bangla": "আমি বুঝতে পারছি।",
-        "english": "I understand."
+        "english": "I understand.",
+        "urdu": "میں سمجھتا ہوں۔"
       },
       {
         "phonetic": "Ami bujhte parchhi na.",
         "bangla": "আমি বুঝতে পারছি না।",
-        "english": "I don't understand."
+        "english": "I don't understand.",
+        "urdu": "میں نہیں سمجھتا۔"
       },
       {
         "phonetic": "Apni ki bujhte parchen?",
         "bangla": "আপনি কি বুঝতে পারছেন?",
-        "english": "Do you understand?"
+        "english": "Do you understand?",
+        "urdu": "کیا آپ سمجھتے ہیں؟"
       },
       {
         "phonetic": "Ektu bujhiye bolben?",
         "bangla": "একটু বুঝিয়ে বলবেন?",
-        "english": "Could you explain a bit?"
+        "english": "Could you explain a bit?",
+        "urdu": "کیا آپ تھوڑا سمجھا سکتے ہیں؟"
       },
       {
         "phonetic": "Arekbar bolben?",
         "bangla": "আরেকবার বলবেন?",
-        "english": "Could you say that again?"
+        "english": "Could you say that again?",
+        "urdu": "کیا آپ یہ دوبارہ کہہ سکتے ہیں؟"
       },
       {
         "phonetic": "Ektu aaste bolben?",
         "bangla": "একটু আস্তে বলবেন?",
-        "english": "Could you speak a bit slowly?"
+        "english": "Could you speak a bit slowly?",
+        "urdu": "کیا آپ تھوڑا آہستہ بول سکتے ہیں؟"
       }
     ]
   },
@@ -144,107 +169,128 @@ window.PHRASE_DATA = [
       {
         "phonetic": "Ami ekta bishoy jante chai.",
         "bangla": "আমি একটা বিষয় জানতে চাই।",
-        "english": "I'd like to know something."
+        "english": "I'd like to know something.",
+        "urdu": "میں کچھ جاننا چاہتا ہوں۔"
       },
       {
         "phonetic": "Apni ki amake bolte parben...?",
         "bangla": "আপনি কি আমাকে বলতে পারবেন...?",
-        "english": "Could you tell me...?"
+        "english": "Could you tell me...?",
+        "urdu": "کیا آپ مجھے بتا سکتے ہیں...؟"
       },
       {
         "phonetic": "Eta kivabe kaj kore?",
         "bangla": "এটা কীভাবে কাজ করে?",
-        "english": "How does this work?"
+        "english": "How does this work?",
+        "urdu": "یہ کیسے کام کرتا ہے؟"
       },
       {
         "phonetic": "Etar mane ki?",
         "bangla": "এটার মানে কী?",
-        "english": "What does it mean?"
+        "english": "What does it mean?",
+        "urdu": "اس کا کیا مطلب ہے؟"
       },
       {
         "phonetic": "Eta kokhon ghotbe?",
         "bangla": "এটা কখন ঘটবে?",
-        "english": "When will this happen?"
+        "english": "When will this happen?",
+        "urdu": "یہ کب ہوگا؟"
       },
       {
         "phonetic": "Eta kothay pabo?",
         "bangla": "এটা কোথায় পাবো?",
-        "english": "Where can I find this?"
+        "english": "Where can I find this?",
+        "urdu": "میں یہ کہاں سے پا سکتا ہوں؟"
       },
       {
         "phonetic": "Etar dam koto?",
         "bangla": "এটার দাম কত?",
-        "english": "How much does it cost?"
+        "english": "How much does it cost?",
+        "urdu": "اس کی قیمت کتنی ہے؟"
       },
       {
         "phonetic": "Eta koto shomoy nibe?",
         "bangla": "এটা কত সময় নেবে?",
-        "english": "How long will it take?"
+        "english": "How long will it take?",
+        "urdu": "اس میں کتنا وقت لگے گا؟"
       },
       {
         "phonetic": "Apnar kache ki etar bistarito ache?",
         "bangla": "আপনার কাছে কি এটার বিস্তারিত আছে?",
-        "english": "Do you have details on this?"
+        "english": "Do you have details on this?",
+        "urdu": "کیا آپ کے پاس اس کی تفصیلات ہیں؟"
       },
       {
         "phonetic": "Apni ki amake ekta udahoron dite parben?",
         "bangla": "আপনি কি আমাকে একটা উদাহরণ দিতে পারবেন?",
-        "english": "Can you give me an example?"
+        "english": "Can you give me an example?",
+        "urdu": "کیا آپ مجھے ایک مثال دے سکتے ہیں؟"
       },
       {
         "phonetic": "Ami ki jante pari keno?",
         "bangla": "আমি কি জানতে পারি কেন?",
-        "english": "May I know why?"
+        "english": "May I know why?",
+        "urdu": "کیا میں جان سکتا ہوں کیوں؟"
       },
       {
         "phonetic": "Eta ke korbe?",
         "bangla": "এটা কে করবে?",
-        "english": "Who will do this?"
+        "english": "Who will do this?",
+        "urdu": "یہ کون کرے گا؟"
       },
       {
         "phonetic": "Eta ki?",
         "bangla": "এটা কী?",
-        "english": "What is this?"
+        "english": "What is this?",
+        "urdu": "یہ کیا ہے؟"
       },
       {
         "phonetic": "Eta kemon?",
         "bangla": "এটা কেমন?",
-        "english": "How is it?"
+        "english": "How is it?",
+        "urdu": "یہ کیسا ہے؟"
       },
       {
         "phonetic": "Apni ki nishchit?",
         "bangla": "আপনি কি নিশ্চিত?",
-        "english": "Are you sure?"
+        "english": "Are you sure?",
+        "urdu": "کیا آپ یقینی ہیں؟"
       },
       {
         "phonetic": "Apni ki eta shomporke janen?",
         "bangla": "আপনি কি এটা সম্পর্কে জানেন?",
-        "english": "Do you know about this?"
+        "english": "Do you know about this?",
+        "urdu": "کیا آپ اس کے بارے میں جانتے ہیں؟"
       },
       {
         "phonetic": "Amar ekta proshno ache.",
         "bangla": "আমার একটা প্রশ্ন আছে।",
-        "english": "I have a question."
+        "english": "I have a question.",
+        "urdu": "میرا ایک سوال ہے۔"
       },
       {
         "phonetic": "Ami ekta bishoy porishkar korte chai.",
         "bangla": "আমি একটা বিষয় পরিষ্কার করতে চাই।",
-        "english": "I want to clarify something."
+        "english": "I want to clarify something.",
+        "urdu": "میں کچھ واضح کرنا چاہتا ہوں۔"
       },
       {
         "phonetic": "Apni ki amake eta bujhte shahajjo korben?",
         "bangla": "আপনি কি আমাকে এটা বুঝতে সাহায্য করবেন?",
-        "english": "Can you help me understand this?"
+        "english": "Can you help me understand this?",
+        "urdu": "کیا آپ مجھے یہ سمجھنے میں مدد کر سکتے ہیں؟"
       },
       {
         "phonetic": "Eta ki shombhob?",
         "bangla": "এটা কি সম্ভব?",
-        "english": "Is it possible?"
+        "english": "Is it possible?",
+        "urdu": "کیا یہ ممکن ہے؟"
       },
       {
         "phonetic": "Eta ki thik hobe?",
         "bangla": "এটা কি ঠিক হবে?",
-        "english": "Will it be okay?"
+        "english": "Will it be okay?",
+        "urdu": "کیا یہ ٹھیک ہوگا؟"
       }
     ]
   },

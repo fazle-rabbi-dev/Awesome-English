@@ -6,8 +6,11 @@
 }
 
 .chapter {
+  min-width: 0;
   padding-top: 30px;
   scroll-margin-top: calc(var(--topbar-h) + 22px);
+  /* Long unbreakable strings (e.g. concatenated keywords) must never widen the page. */
+  overflow-wrap: anywhere;
 }
 
 .chapter + .chapter {
@@ -103,6 +106,120 @@
   color: var(--ink-soft);
 }
 
+/* ---------- Word list (guide) ---------- */
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 4px;
+}
+
+.word-tag {
+  min-width: 0;
+  padding: 8px 15px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Mistake cards (guide) ---------- */
+.mistake-card + .mistake-card {
+  margin-top: 12px;
+}
+
+.mistake-card {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mistake-row {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  min-width: 0;
+}
+
+.mistake-label {
+  flex: none;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 2px 12px;
+  border-radius: 6px;
+}
+
+.label-wrong {
+  color: #9f3a2b;
+  background: color-mix(in srgb, #9f3a2b 12%, var(--surface));
+}
+
+.label-right {
+  color: var(--moss);
+  background: color-mix(in srgb, var(--moss) 14%, var(--surface));
+}
+
+.mistake-text {
+  min-width: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.mistake-bn {
+  font-family: var(--font-bn);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  padding-top: 4px;
+  border-top: 1px dashed var(--line);
+}
+
+/* ---------- Vocab cards (guide) ---------- */
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  padding-bottom: 4px;
+}
+
+.vocab-card {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.vocab-word {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.vocab-meaning {
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
 /* ---------- Phrase grid ---------- */
 .phrase-grid {
   display: grid;
@@ -171,6 +288,15 @@
   letter-spacing: -0.005em;
   color: var(--ink);
   text-wrap: pretty;
+}
+
+.phrase-urdu {
+  font-family: var(--font-bn);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  direction: rtl;
+  text-align: right;
 }
 
 .phrase mark {
@@ -615,6 +741,7 @@
   margin: 0 auto;
 }
 .resource-bar .text-btn { padding: 6px 10px; }
+#langSelect, #langSelect option { color: var(--ink); background: var(--surface); }
 @media (max-width: 640px) {
   .chapter-count {
     display: none;
