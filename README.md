@@ -1,8 +1,6 @@
 <div align='center'>
 
-
-
-<img src="./vibe-coded.svg"/>
+![Vibe-Coded](https://img.shields.io/badge/Vibe--Coded-FF6B6B?style=plastic)
 
 # Awesome English
 
@@ -18,8 +16,6 @@ An English learning site for Bengali people — everyday phrases, sentence patte
 
 </div>
 </div>
-
-
 
 **Live:** https://awesome-english.surge.sh
 
