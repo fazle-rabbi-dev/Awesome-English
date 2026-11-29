@@ -136,13 +136,13 @@
           </p>
         </div>
         <div class="app-cta-action">
-          <a class="apk-btn" href="English-Boss.apk" download="English-Boss.apk">
+          <button class="apk-btn" type="button">
             <span class="apk-btn-icon icon" data-icon="download" aria-hidden="true"></span>
             <span class="apk-btn-text">
-              <strong>Download the APK</strong>
-              <small>Android · 133 KB</small>
+              <strong>Install app</strong>
+              <small>PWA · offline</small>
             </span>
-          </a>
+          </button>
           <p class="apk-note">Allow installs from your browser when asked.</p>
         </div>
       </section>
@@ -212,5 +212,16 @@
     (function(){var b=document.getElementById('resourceFabBtn');var m=document.getElementById('resourceFabMenu');if(b&&m){b.addEventListener('click',function(){m.hidden=!m.hidden;});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!m.contains(e.target)){m.hidden=true;}});}})();
   </script>
 
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("./sw.js");}</script>
+<script>
+  (function(){
+    var deferredPrompt=null;
+    window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferredPrompt=e; });
+    var btn=document.querySelector('.apk-btn');
+    if(btn){ btn.addEventListener('click', function(e){
+      if(deferredPrompt){ e.preventDefault(); deferredPrompt.prompt(); deferredPrompt.userChoice.then(function(){ deferredPrompt=null; }); }
+    }); }
+  })();
+</script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Awesome English
 
-A static website combining three English-learning resources into one site, styled with the "English Boss" design system. Deployed as a static site and also wrapped in a WebView APK for offline access.
+A static website combining three English-learning resources into one site, styled with the "English Boss" design system. Deployed as a static site and PWA with offline support (service worker).
 
 ## Resources
 
@@ -14,7 +14,7 @@ A static website combining three English-learning resources into one site, style
 - Local SVG icons, no remote assets.
 - CSS: `css/tokens.css`, `css/layout.css`, `css/components.css`.
 - JS: `js/icons.js`, `js/data.js`, `js/ui.js`, `js/theme.js`, `js/app.js`.
-- PWA: `manifest.json`. No service worker (intentional).
+- PWA: `manifest.json` + `sw.js` service worker (offline-first caching).
 - Resource picker nav links between the three pages.
 
 ## Structure
