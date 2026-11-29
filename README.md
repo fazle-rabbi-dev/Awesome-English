@@ -1,4 +1,6 @@
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<div align='center'>
+
+
 
 <img src="./vibe-coded.svg"/>
 
@@ -10,9 +12,14 @@ An English learning site for Bengali people — everyday phrases, sentence patte
 
 <div>
 
+*Built with*
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![PWA](https://img.shields.io/badge/PWA-offline--ready-5A0FC8?logo=pwa&logoColor=white) ![No build step](https://img.shields.io/badge/build-none-brightgreen)
 
 </div>
+</div>
+
+
 
 **Live:** https://awesome-english.surge.sh
 
