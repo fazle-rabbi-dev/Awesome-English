@@ -25,6 +25,6 @@ structures.html       Sentence patterns (placeholder)
 guide.html            Spoken English guide (placeholder)
 manifest.json
 css/  js/  assets/
-english-learn-website/   original older site (source data)
-english-boss/            original newer site (source design + data)
 ```
+
+Data lives in `js/data.js`, `js/data-structures.js`, and `js/data-guide.js`.
